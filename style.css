@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    ;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(https://github.com/CodeWithHarry/Sigma-Web-Dev-Course/blob/main/Video%2053/assets/images/bg.jpg?raw=true);
+    height: 70vh;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    background-color: black;
+    position: absolute;
+    opacity: 0.50;
+    top: 0;
+}
+
+nav {
+    max-width: 60vw;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    z-index: 10;
+    position: relative;
+}
+
+nav button {
+    z-index: 10;
+    position: relative;
+}
+
+.hero {
+    height: calc(100% - 62px);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    gap: 18px;
+    padding: 0 30px;
+}
+
+.hero> :first-child {
+    font-family: "poppins";
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 300;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 200;
+    font-size: 19px;
+    text-align: center;
+}
+.separation{
+    height: 7px;
+    background-color: rgb(77, 77, 77);
+} 
+.btn{
+    
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: white;
+}
+.btn-red-sm{
+    background-color: red;
+    color: white;
+}
+.btn-red{
+    background-color: red ;
+    color: white;
+}
